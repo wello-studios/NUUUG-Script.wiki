@@ -2,4 +2,4 @@
 
 <h1 align="center">NUUUG Script</h1>
 
-<h3 align="center">Python-based language for easy programming.</h3>
+<h3 align="center">파이썬 기반의 간편한 프로그래밍을 위한 언어.</h3>
